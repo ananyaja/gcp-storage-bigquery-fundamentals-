@@ -1,5 +1,10 @@
 # GCP Cloud Storage & BigQuery Fundamentals
 
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/ananyaja/gcp-storage-bigquery-fundamentals-/blob/main/notebooks/gcs_to_bigquery_end_to_end.ipynb)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+[![Google Cloud](https://img.shields.io/badge/Google%20Cloud-4285F4?logo=googlecloud&logoColor=white)](https://cloud.google.com/)
+[![BigQuery](https://img.shields.io/badge/BigQuery-Standard%20SQL-669DF6?logo=googlebigquery&logoColor=white)](https://cloud.google.com/bigquery)
+
 Modular **Google Cloud Storage (`gcloud storage`)** commands, **BigQuery CLI (`bq`)** scripts, and **BigQuery Standard SQL** patterns for deterministic data staging, cleaning, deduplication, and quarantine isolation—paired with a unified **Google Colab** notebook.
 
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/ananyaja/gcp-storage-bigquery-fundamentals-/blob/main/notebooks/gcs_to_bigquery_end_to_end.ipynb)
